@@ -3,7 +3,7 @@ cask "ploy" do
   name "ploy"
   desc "Ploy - Infrastructure orchestration and deployment platform"
   homepage "https://github.com/iw2rmb/ploy"
-  version "0.1.18-rc30"
+  version "0.1.18-rc31"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "ploy" do
   on_macos do
     on_intel do
       url "https://github.com/iw2rmb/ploy/releases/download/v#{version}/ploy_#{version}_darwin_amd64.tar.gz"
-      sha256 "dd5414ca92ca8dae6fdf5a5254539e5c41d5240008c1d469ebaae1d3164cbc76"
+      sha256 "a4db637e0f26b6957cb32eae6f775e1bcd984fe03cd3e06415a410dfcb22d784"
     end
     on_arm do
       url "https://github.com/iw2rmb/ploy/releases/download/v#{version}/ploy_#{version}_darwin_arm64.tar.gz"
-      sha256 "d423bc16d2d5b11d60842688b1ccfdb0bb38c71b2e4db0a24e241b7cf89b44d9"
+      sha256 "ee30a6251dc1642afe80e8bf5893fa87a03f869cbfb64ba55a2d4b9ab86d22e1"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/iw2rmb/ploy/releases/download/v#{version}/ploy_#{version}_linux_amd64.tar.gz"
-      sha256 "5e045f848be9f615f0e7b140cd769f277d076ca3250e507831db6779b8958c77"
+      sha256 "5a266f30bf6b0f687ba518b7317aa770c3e880f00453793ad66f0dedaa7890ac"
     end
     on_arm do
       url "https://github.com/iw2rmb/ploy/releases/download/v#{version}/ploy_#{version}_linux_arm64.tar.gz"
-      sha256 "7b14e393cca89e41c2b6b69363f8b3b893ffe120a50bc94ddd99773b605327e7"
+      sha256 "5c8e9fe69bc0bdaa0f8050952f5348862cca4ebb874adba31ad671d74e4b2c7a"
     end
   end
 
